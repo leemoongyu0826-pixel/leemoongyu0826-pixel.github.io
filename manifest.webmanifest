@@ -1,0 +1,23 @@
+{
+  "name": "포스축구 아카데미",
+  "short_name": "포스축구",
+  "description": "포스축구 아카데미 - 수업 문의, 유니폼 주문, 상담 신청",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
